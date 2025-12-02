@@ -1,0 +1,3 @@
+# Colab ke first cell mein yeh dalo:
+!git clone https://github.com/your-username/news-bot.git
+%cd news-bot
