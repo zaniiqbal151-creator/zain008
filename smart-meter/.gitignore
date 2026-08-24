@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Backend
+backend/instance/
+backend/.env
+
+# ML — real Kaggle/UCI dataset is large and not redistributed; the sample
+# dataset (sample_household_power_daily.csv) IS committed for reproducibility.
+ml/data/household_power_consumption.txt
+ml/data/*.zip
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --color-bg: #10151a;
+  --color-panel: #161c22;
+  --color-panel-raised: #1c232b;
+  --color-border: #262f38;
+  --color-border-soft: #1e262e;
+
+  --color-text: #e7ebef;
+  --color-text-dim: #8b98a5;
+  --color-text-faint: #5d6873;
+
+  --color-accent: #e8934a;
+  --color-accent-dim: #b56d33;
+  --color-accent-soft: #3a2a1c;
+
+  --color-ok: #5fbf8f;
+  --color-warn: #e8c04a;
+  --color-danger: #e0654f;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+/* thin, dark scrollbars fit the meter aesthetic better than the OS default */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 4px;
+}

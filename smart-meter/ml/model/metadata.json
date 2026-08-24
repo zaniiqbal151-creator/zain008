@@ -1,0 +1,24 @@
+{
+  "trained_at": "2026-08-24T15:55:53.069592+00:00",
+  "dataset_source": "synthetic-sample-dataset",
+  "n_rows_total": 1431,
+  "n_rows_train": 1144,
+  "n_rows_test": 287,
+  "feature_columns": [
+    "avg_kw",
+    "peak_kw",
+    "total_kwh",
+    "rolling_7d_avg_kwh",
+    "rolling_30d_avg_kwh",
+    "day_of_week",
+    "is_weekend",
+    "month"
+  ],
+  "target": "sum of total_kwh over the next 30 days",
+  "model": "sklearn Pipeline(StandardScaler, XGBRegressor)",
+  "metrics": {
+    "r2": 0.7169,
+    "mae_kwh": 34.58,
+    "mae_bill_approx": 1556.23
+  }
+}
